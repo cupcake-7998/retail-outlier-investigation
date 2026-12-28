@@ -2,6 +2,10 @@
 
 Explore unusually low and high retail values before deciding whether they need attention.
 
+## Live Streamlit app
+
+[Open Retail Outlier Investigation](https://retail-outlier-investigation-5vazmggrge47dnvors5mts.streamlit.app/)
+
 ## Overview
 
 The app uses the 1st and 99th percentiles to flag records for review, then pairs a histogram with a box plot to make the distribution easier to inspect.
